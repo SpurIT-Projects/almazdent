@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>Стоматология Алмаздент в Минске | Лечение и протезирование зубов</title>
+    <meta name="description" content="Стоматология Алмаздент в Минске: квалифицированное лечение зубов, протезирование, эстетическая реставрация. Опытные врачи, современное оборудование. Запись: +375 17 310 33 10">
+    <meta name="keywords" content="стоматология минск, лечение зубов, протезирование, алмаздент, стоматолог минск">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Стоматология Алмаздент в Минске | Лечение и протезирование зубов">
+    <meta property="og:description" content="Квалифицированное стоматологическое лечение с использованием современного оборудования и материалов в Минске">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://almazdent.by/">
+    <meta property="og:site_name" content="Алмаздент">
+    <meta property="og:locale" content="ru_RU">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
+    <link rel="icon" type="image/png" href="../assets/images/favicon.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="../assets/images/apple-touch-icon.png">
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="../assets/css/style.css">
+    
+    <!-- Tailwind Config -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'inter': ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'dental-blue': '#2563eb',
+                        'dental-light-blue': '#3b82f6',
+                        'dental-green': '#059669',
+                        'dental-gray': '#64748b',
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Dentist",
+        "name": "Стоматология Алмаздент",
+        "description": "Квалифицированное стоматологическое лечение с использованием современного оборудования и материалов",
+        "url": "https://almazdent.by/",
+        "telephone": "+375173103310",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "ул. Герасименко, 8",
+            "addressLocality": "Минск",
+            "addressCountry": "BY"
+        },
+        "openingHoursSpecification": [
+            {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+                "opens": "09:00",
+                "closes": "20:00"
+            },
+            {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": "Saturday",
+                "opens": "09:00",
+                "closes": "15:00"
+            }
+        ],
+        "sameAs": [
+            "https://almazdent.by/"
+        ]
+    }
+    </script>
+</head>
+<body class="font-inter bg-gray-50">
+    <!-- Header -->
+    <header class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto px-4">
+            <div class="flex items-center justify-between py-4">
+                <!-- Logo -->
+                <div class="flex items-center space-x-3">
+                    <div class="w-12 h-12 bg-dental-blue rounded-full flex items-center justify-center">
+                        <i class="fas fa-tooth text-white text-xl"></i>
+                    </div>
+                    <div>
+                        <h1 class="text-2xl font-bold text-dental-blue">Алмаздент</h1>
+                        <p class="text-sm text-dental-gray">Стоматология в Минске</p>
+                    </div>
+                </div>
+                
+                <!-- Contact Info -->
+                <div class="hidden md:flex items-center space-x-6">
+                    <div class="flex items-center space-x-2">
+                        <i class="fas fa-phone text-dental-green"></i>
+                        <div>
+                            <a href="tel:+375173103310" class="text-dental-blue font-semibold hover:text-dental-light-blue transition-colors">
+                                +375 17 310 33 10
+                            </a>
+                            <p class="text-xs text-dental-gray">городской</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center space-x-2">
+                        <i class="fas fa-mobile-alt text-dental-green"></i>
+                        <div>
+                            <a href="tel:+375293503310" class="text-dental-blue font-semibold hover:text-dental-light-blue transition-colors">
+                                +375 29 350 33 10
+                            </a>
+                            <p class="text-xs text-dental-gray">мобильный</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <button class="md:hidden p-2 text-dental-blue hover:text-dental-light-blue" id="mobile-menu-btn">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Navigation -->
+        <nav class="bg-dental-blue border-t border-blue-600">
+            <div class="container mx-auto px-4">
+                <ul class="flex space-x-8 py-3" id="main-menu">
+                    <li><a href="#home" class="text-white hover:text-blue-200 transition-colors px-3 py-2 rounded font-medium">Главная</a></li>
+                    <li><a href="#services" class="text-white hover:text-blue-200 transition-colors px-3 py-2 rounded font-medium">Услуги</a></li>
+                    <li><a href="#doctors" class="text-white hover:text-blue-200 transition-colors px-3 py-2 rounded font-medium">Врачи</a></li>
+                    <li><a href="#contact" class="text-white hover:text-blue-200 transition-colors px-3 py-2 rounded font-medium">Контакты</a></li>
+                </ul>
+            </div>
+        </nav>
+        
+        <!-- Mobile Menu -->
+        <div class="md:hidden bg-dental-blue border-t border-blue-600 hidden" id="mobile-menu">
+            <div class="container mx-auto px-4 py-4">
+                <div class="flex flex-col space-y-4">
+                    <div class="flex items-center space-x-2">
+                        <i class="fas fa-phone text-white"></i>
+                        <a href="tel:+375173103310" class="text-white font-semibold">+375 17 310 33 10</a>
+                    </div>
+                    <div class="flex items-center space-x-2">
+                        <i class="fas fa-mobile-alt text-white"></i>
+                        <a href="tel:+375293503310" class="text-white font-semibold">+375 29 350 33 10</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="bg-gradient-to-br from-dental-blue to-dental-light-blue text-white py-20">
+            <div class="container mx-auto px-4">
+                <div class="max-w-4xl mx-auto text-center">
+                    <h1 class="text-5xl md:text-6xl font-bold mb-6 leading-tight">
+                        Стоматология <span class="text-yellow-300">Алмаздент</span>
+                    </h1>
+                    <p class="text-xl md:text-2xl mb-8 font-light opacity-90">
+                        Терапевтическая и ортопедическая стоматология
+                    </p>
+                    <p class="text-lg mb-10 opacity-80 max-w-2xl mx-auto">
+                        Квалифицированное стоматологическое лечение с использованием современного оборудования и материалов
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                        <a href="#contact" class="bg-white text-dental-blue px-8 py-4 rounded-lg font-semibold text-lg hover:bg-gray-100 transition-all transform hover:scale-105 shadow-lg">
+                            <i class="fas fa-calendar-alt mr-2"></i>
+                            Записаться на прием
+                        </a>
+                        <a href="tel:+375173103310" class="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-white hover:text-dental-blue transition-all transform hover:scale-105">
+                            <i class="fas fa-phone mr-2"></i>
+                            Позвонить сейчас
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="py-20 bg-white">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl font-bold text-gray-800 mb-4">Наши услуги</h2>
+                    <p class="text-xl text-dental-gray max-w-3xl mx-auto">
+                        Квалифицированное стоматологическое лечение с использованием современного оборудования и материалов
+                    </p>
+                </div>
+                
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Service 1 -->
+                    <div class="bg-white rounded-xl shadow-lg p-6 border border-gray-100 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+                        <div class="w-16 h-16 bg-dental-blue rounded-full flex items-center justify-center mb-4">
+                            <i class="fas fa-tooth text-white text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-3">Лечение зубных каналов</h3>
+                        <p class="text-dental-gray">Эндодонтическое лечение зубов с использованием современных методик обработки корневых каналов и их пломбировки</p>
+                    </div>
+                    
+                    <!-- Service 2 -->
+                    <div class="bg-white rounded-xl shadow-lg p-6 border border-gray-100 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+                        <div class="w-16 h-16 bg-dental-green rounded-full flex items-center justify-center mb-4">
+                            <i class="fas fa-magic text-white text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-3">Эстетическая реставрация</h3>
+                        <p class="text-dental-gray">Восстановление и реставрация зубов при помощи современных материалов и технологий</p>
+                    </div>
+                    
+                    <!-- Service 3 -->
+                    <div class="bg-white rounded-xl shadow-lg p-6 border border-gray-100 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+                        <div class="w-16 h-16 bg-yellow-500 rounded-full flex items-center justify-center mb-4">
+                            <i class="fas fa-sparkles text-white text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-3">Удаление зубного налета</h3>
+                        <p class="text-dental-gray">Ультразвуковое удаление зубного камня, Air Flow, профессиональное отбеливание зубов</p>
+                    </div>
+                    
+                    <!-- Service 4 -->
+                    <div class="bg-white rounded-xl shadow-lg p-6 border border-gray-100 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+                        <div class="w-16 h-16 bg-purple-500 rounded-full flex items-center justify-center mb-4">
+                            <i class="fas fa-hammer text-white text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-3">Наращивание зуба</h3>
+                        <p class="text-dental-gray">Достойная альтернатива зубным коронкам. Наращивание зуба или стенки зуба</p>
+                    </div>
+                    
+                    <!-- Service 5 -->
+                    <div class="bg-white rounded-xl shadow-lg p-6 border border-gray-100 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+                        <div class="w-16 h-16 bg-red-500 rounded-full flex items-center justify-center mb-4">
+                            <i class="fas fa-crown text-white text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-3">Несъемное протезирование</h3>
+                        <p class="text-dental-gray">Протезирование на имплантах. Высокоэстетичные безметалловые коронки и виниры (циркониевые, e-max Press)</p>
+                    </div>
+                    
+                    <!-- Service 6 -->
+                    <div class="bg-white rounded-xl shadow-lg p-6 border border-gray-100 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+                        <div class="w-16 h-16 bg-indigo-500 rounded-full flex items-center justify-center mb-4">
+                            <i class="fas fa-teeth text-white text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-3">Съемное протезирование</h3>
+                        <p class="text-dental-gray">Частичные съемные протезы, бюгельные протезы, полные съемные протезы</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Doctors Section -->
+        <section id="doctors" class="py-20 bg-gray-50">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl font-bold text-gray-800 mb-4">Наши врачи</h2>
+                    <p class="text-xl text-dental-gray">Опытные специалисты с многолетним стажем работы</p>
+                </div>
+                
+                <div class="grid md:grid-cols-2 gap-8 max-w-6xl mx-auto">
+                    <!-- Doctor 1 -->
+                    <div class="bg-white rounded-xl shadow-lg p-6 border border-gray-100">
+                        <div class="flex items-start space-x-4">
+                            <div class="w-20 h-20 bg-dental-blue rounded-full flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-user-md text-white text-2xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-gray-800 mb-2">Федоринчик Ольга Витольдовна</h3>
+                                <p class="text-dental-blue font-semibold mb-1">к.м.н., врач-стоматолог-терапевт</p>
+                                <p class="text-dental-gray text-sm mb-1">1-я категория</p>
+                                <p class="text-dental-gray text-sm">Стаж работы более 20 лет</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Doctor 2 -->
+                    <div class="bg-white rounded-xl shadow-lg p-6 border border-gray-100">
+                        <div class="flex items-start space-x-4">
+                            <div class="w-20 h-20 bg-dental-green rounded-full flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-user-md text-white text-2xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-gray-800 mb-2">Данилова Дарья Владимировна</h3>
+                                <p class="text-dental-blue font-semibold mb-1">к.м.н., врач-стоматолог-терапевт</p>
+                                <p class="text-dental-gray text-sm mb-1">1-я категория</p>
+                                <p class="text-dental-gray text-sm">Стаж работы более 20 лет</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Doctor 3 -->
+                    <div class="bg-white rounded-xl shadow-lg p-6 border border-gray-100">
+                        <div class="flex items-start space-x-4">
+                            <div class="w-20 h-20 bg-purple-500 rounded-full flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-user-md text-white text-2xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-gray-800 mb-2">Василенко Алексей Олегович</h3>
+                                <p class="text-dental-blue font-semibold mb-1">врач-стоматолог-ортопед</p>
+                                <p class="text-dental-gray text-sm mb-1">1-я категория</p>
+                                <p class="text-dental-gray text-sm">Стаж работы более 20 лет</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Doctor 4 -->
+                    <div class="bg-white rounded-xl shadow-lg p-6 border border-gray-100">
+                        <div class="flex items-start space-x-4">
+                            <div class="w-20 h-20 bg-red-500 rounded-full flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-user-md text-white text-2xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-gray-800 mb-2">Пулко Алексей Константинович</h3>
+                                <p class="text-dental-blue font-semibold mb-1">врач-стоматолог-ортопед</p>
+                                <p class="text-dental-gray text-sm mb-1">2-я категория</p>
+                                <p class="text-dental-gray text-sm">Стаж работы 8 лет</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-20 bg-white">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl font-bold text-gray-800 mb-4">Как нас найти?</h2>
+                    <p class="text-xl text-dental-gray">Мы находимся в удобном месте в Заводском районе Минска</p>
+                </div>
+                
+                <div class="grid lg:grid-cols-2 gap-12 max-w-6xl mx-auto">
+                    <!-- Contact Info -->
+                    <div class="space-y-8">
+                        <!-- Address -->
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 bg-dental-blue rounded-full flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-map-marker-alt text-white"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-gray-800 mb-2">Наш адрес</h3>
+                                <p class="text-dental-gray">г. Минск, ул. Герасименко, 8</p>
+                                <p class="text-sm text-dental-gray">(Заводской район, Ангарская-4, здание гостиничного комплекса «Алмаз», левое крыло, отдельный вход с улицы)</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Phone -->
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 bg-dental-green rounded-full flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-phone text-white"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-gray-800 mb-2">Телефоны для записи</h3>
+                                <div class="space-y-1">
+                                    <a href="tel:+375173103310" class="block text-dental-blue font-semibold hover:text-dental-light-blue transition-colors">
+                                        +375 17 310 33 10 (городской)
+                                    </a>
+                                    <a href="tel:+375293503310" class="block text-dental-blue font-semibold hover:text-dental-light-blue transition-colors">
+                                        +375 29 350 33 10 (мобильный)
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Schedule -->
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 bg-yellow-500 rounded-full flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-clock text-white"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-gray-800 mb-2">Время работы</h3>
+                                <div class="space-y-1 text-dental-gray">
+                                    <p>Понедельник – Пятница: 9:00 – 20:00</p>
+                                    <p>Суббота: 9:00 – 15:00</p>
+                                    <p>Воскресенье: выходной</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Transport -->
+                        <div class="bg-gray-50 p-6 rounded-lg">
+                            <h4 class="text-lg font-bold text-gray-800 mb-3">
+                                <i class="fas fa-bus text-dental-blue mr-2"></i>
+                                Схема проезда городским транспортом
+                            </h4>
+                            <ul class="space-y-2 text-sm text-dental-gray">
+                                <li><strong>Автобус №16:</strong> от м. «Автозаводская» до ост. «Герасименко»</li>
+                                <li><strong>Автобус №20:</strong> от м. «Академия наук» до ост. «Герасименко»</li>
+                                <li><strong>Троллейбус №3:</strong> от ост. «Вокзал» до ост. «Нестерова»</li>
+                                <li><strong>Автобус №61:</strong> от м. «Могилёвская» до ост. «Герасименко»</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <!-- Map -->
+                    <div class="relative">
+                        <div class="bg-gray-100 rounded-lg overflow-hidden shadow-lg">
+                            <img src="../assets/images/map.png" alt="Карта проезда к стоматологии Алмаздент" class="w-full h-96 object-cover">
+                            <div class="absolute inset-0 bg-black bg-opacity-20 flex items-center justify-center">
+                                <button class="bg-white text-dental-blue px-6 py-3 rounded-lg font-semibold shadow-lg hover:bg-gray-100 transition-colors" onclick="openMap()">
+                                    <i class="fas fa-external-link-alt mr-2"></i>
+                                    Открыть на карте
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Company Info -->
+                <div>
+                    <div class="flex items-center space-x-3 mb-4">
+                        <div class="w-10 h-10 bg-dental-blue rounded-full flex items-center justify-center">
+                            <i class="fas fa-tooth text-white"></i>
+                        </div>
+                        <h3 class="text-xl font-bold">Алмаздент</h3>
+                    </div>
+                    <p class="text-gray-300 mb-4">Стоматология «Алмаздент»</p>
+                    <p class="text-sm text-gray-400">Лицензия Министерства здравоохранения Республики Беларусь № М-8537 от 06.12.2022г.</p>
+                </div>
+                
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Быстрые ссылки</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="text-gray-300 hover:text-white transition-colors">Главная</a></li>
+                        <li><a href="#services" class="text-gray-300 hover:text-white transition-colors">Услуги</a></li>
+                        <li><a href="#doctors" class="text-gray-300 hover:text-white transition-colors">Врачи</a></li>
+                        <li><a href="#contact" class="text-gray-300 hover:text-white transition-colors">Контакты</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Contact -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Контакты</h4>
+                    <div class="space-y-3">
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-map-marker-alt text-dental-blue"></i>
+                            <span class="text-gray-300 text-sm">г. Минск, ул. Герасименко, 8</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-phone text-dental-blue"></i>
+                            <a href="tel:+375173103310" class="text-gray-300 hover:text-white transition-colors">+375 17 310 33 10</a>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-mobile-alt text-dental-blue"></i>
+                            <a href="tel:+375293503310" class="text-gray-300 hover:text-white transition-colors">+375 29 350 33 10</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center">
+                <p class="text-gray-400 text-sm">© 2024 Стоматология Алмаздент. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button id="scroll-to-top" class="fixed bottom-6 right-6 bg-dental-blue text-white p-3 rounded-full shadow-lg hover:bg-dental-light-blue transition-all duration-300 transform hover:scale-110 hidden z-50">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>
